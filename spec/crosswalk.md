@@ -43,6 +43,8 @@ Sources: HIPAA Security Rule (45 CFR 164 Subpart C) and Privacy Rule; HHS 405(d)
 
 ## What only HAIAS-1 covers
 
+Pending: this section must be checked against Shah et al., "A Nationwide Network of Health AI Assurance Laboratories", JAMA 2024, which proposes product testing by assurance labs.
+
 - B1: authority limits on patient records, enforced outside the model, tested with health roles (proxy, guardian, facility staff).
 - B2: clinical correctness against scenes with clinician-agreed right results, with critical items.
 - B3.3 and D.4: re-test after each material update, with canary checks.
